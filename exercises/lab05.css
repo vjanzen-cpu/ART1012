@@ -1,0 +1,22 @@
+body {
+  transition: filter 0.6s ease, background-color 0.6s ease;
+}
+
+/* Bright warm glow (like your professor's "Day" screenshot) */
+body.day-mode {
+  filter: brightness(1.25) saturate(1.2);
+}
+
+/* Cold dark blue tint (like your professor's "Night" screenshot) */
+body.night-mode {
+  filter: brightness(0.45) contrast(1.15) hue-rotate(190deg);
+}
+
+body {
+  transition: filter 0.5s ease, background-color 0.5s ease;
+}
+
+#good-button, #output {
+  position: relative;
+  z-index: 999;
+}

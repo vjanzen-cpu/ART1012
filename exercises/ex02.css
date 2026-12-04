@@ -1,0 +1,13 @@
+p { color: purple; }
+
+.highlight_01 {
+    background-color: #aef39a ;
+}
+
+.highlight_02 {
+    background-color: #ffa6d8 ; }
+p {font-weight: bold;}
+P strong {font-weight: normal;}
+
+.highlight_01 { background: #aef39a; }
+.highlight_01 strong {background: #ddf37b;}
