@@ -1,15 +1,14 @@
-function askTime(whatTime) {
-  let userTime = prompt("Day or Night?");
+function askNumber(whatNumber) {
+    let userNumber = prompt("Guess 1-10?");
 
-  if (userTime && userTime.toLowerCase() === whatTime.toLowerCase()) {
-    $("body").removeClass("night-mode").addClass("day-mode");
-    $("#output").html("<h3>Day</h3><p>The misty forest glows under bright light.</p>");
-  } else {
-    $("body").removeClass("day-mode").addClass("night-mode");
-    $("#output").html("<h3>Night</h3><p>The forest turns cold and dark under the distant moons.</p>");
-  }
+    if (userNumber == whatNumber) {
+        $("#output").html("You got it!");
+    }
+    else {
+        $("#output").html("Noooooope");
+    }
 }
 
 $("#good-button").click(function () {
-  askTime("Day");
+    askNumber(5);
 });
