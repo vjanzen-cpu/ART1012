@@ -9,6 +9,6 @@ function askNumber(whatNumber) {
     }
 }
 
-("#good-button").click(function () {
+$("#good-button").click(function () {
     askNumber(5);
 });
