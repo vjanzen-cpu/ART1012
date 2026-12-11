@@ -21,7 +21,7 @@ $("#forward-arrow").click(function() {
 });
 
 $("#show-location").click(function() {
-  $("#environment-output").html("<p>You find a silent meadow tucked under looming trees.");
+  $("#environment-output").html("<p>You find a silent meadow tucked under looming trees.</p>");
 });
 
 $("#purplemoon").click(function() {
