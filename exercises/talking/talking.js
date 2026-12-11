@@ -1,37 +1,43 @@
- 
 // A says
-let messagesA = ["how are u", "sorry to hear that", "what color would u like it to be",];
+let messagesA = ["how are u", "sorry to hear that", "what color would u like it to be"];
 let counterA = 0;
+
 // B says
-let messagesB = ["terrible", "color of the background sucks", "not this one",];
-let counterb = 0;
+let messagesB = ["terrible", "color of the background sucks", "not this one"];
+let counterB = 0;
 
+$("#character-a").click(function () {
+    if (counterA !== counterB || counterA >= messagesA.length) {
+        return;
+    }
 
+    $("#chat").append("<p class=\"message-A\">Jake: " + messagesA[counterA] + "</p>");
+    counterA = counterA + 1;
+    $("#turn-message").text("Click Finn to reply.");
+});
 
-// when A is cliked
-// A speaks when counterA = counterB
-$("#character-a").click( function () {
+$("#character-b").click(function () {
+    if (counterB >= counterA || counterB >= messagesB.length) {
+        return;
+    }
 
-    if (counterA == 3) {
-        $
-        $
-    if ( counterB > 2 ) { $("#answers").css{"display","flex"); == counterB
-    else if (counterA)
-        $(#"chat").append("<p>"jake: " + messagesB[counterB] "+<p>");
-     
-        counterA=counterA + 1;;
-        }
+    $("#chat").append("<p class=\"message-B\">Finn: " + messagesB[counterB] + "</p>");
+    counterB = counterB + 1;
 
-    }};
-    
+    if (counterB === messagesB.length) {
+        $("#turn-message").text("Choose a background color.");
+        $("#answers").css("display", "flex");
+    } else {
+        $("#turn-message").text("Click Jake to reply.");
+    }
+});
 
- // when B is clicked
- // B speaks when counterB < counterA
- $("#character-a").click(function () {
+$("#answer-green").click(function () {
+    $("body").css("background-color", "lightgreen");
+    $("#turn-message").text("The background is now green.");
+});
 
-    if (counterB < counterA) {
-
- $(#"chat").append("<p>"finn: " + messagesB[counterB] "+</p>");
-    counterB=counterB +1;
-
- 
+$("#answer-pink").click(function () {
+    $("body").css("background-color", "lightpink");
+    $("#turn-message").text("The background is now pink.");
+});
